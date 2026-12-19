@@ -17,7 +17,7 @@ Currently improving my backend depth and system design skills.
 - Performance optimization
 - System design basics
 ## 📫 Connect With Me
-- Portfolio: https://mukund026.itch.io/mukund-nesrekar-interactive-portfolio
+- Portfolio: https://mukund026.itch.io/mukund-nesrekar-interactive-portfolio, https://mukundportfolio-seven.vercel.app/
 - Email: mukundnesrekar@gmail.com
 
 ## 🌐 Socials:
